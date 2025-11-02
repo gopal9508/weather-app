@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+  <div class="container">
+    <!-- Left Section -->
+    <div class="left-section">
+      <h1>🌤️ Weather App</h1>
+      <p class="info">Check current weather of any city instantly!</p>
+      <img src="https://cdn.pixabay.com/photo/2016/03/27/07/08/sun-1283847_1280.png" alt="Weather" class="cat-img">
+    </div>
+
+    <!-- Right Section -->
+    <div class="right-section">
+      <h2>City Weather 🌦️</h2>
+      <input type="text" id="cityInput" placeholder="Enter city name" />
+      <button id="weatherBtn">Get Weather</button>
+      <p id="weather">Weather info will appear here.</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+input {
+  padding: 10px 15px;
+  border: 2px solid #d63384;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #c21870;
+  outline: none;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(214, 51, 132, 0.4);
+}
